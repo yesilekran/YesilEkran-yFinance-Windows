@@ -4,6 +4,8 @@
 Veri çekme kaynağı: yfinance (https://github.com/ranaroussi/yfinance)
 Yahoo Finance verileri bu açık kaynak proje esas alınarak çekilmektedir.
 
+**Sorumluluk Reddi:** Bu uygulama yalnızca kişisel kullanım ve eğitim amaçlıdır. Yahoo, kripto borsaları veya Borsa İstanbul ile bir ilişkisi ya da onayı yoktur. Veriler ilgili borsa ve veri sağlayıcılarına aittir; ticari kullanım için izin gerekebilir. Uygulama yatırım tavsiyesi vermez.
+
 - Ücretsiz
 - Canlı grafikler  (hacim  verisi dahil)
 - Sınırsız indicator
@@ -48,10 +50,6 @@ Sınırlar:
 
 Kaynaktan çalıştırmak için: `python yesilekran_server.py`. `.exe` üretmek için: `build.bat`
 (Python 3.10+ ve `pip install -r requirements.txt` gerekir). Testler: `python tests/test_data_bridge.py`.
-
-> **Sorumluluk Reddi:** Bu uygulama yalnızca kişisel kullanım ve eğitim amaçlıdır. Yahoo, kripto borsaları veya Borsa İstanbul ile
-> bir ilişkisi ya da onayı yoktur. Veriler ilgili borsa ve veri sağlayıcılarına aittir; ticari kullanım için izin
-> gerekebilir. Uygulama yatırım tavsiyesi vermez.
 
 ## Özellikler
 
