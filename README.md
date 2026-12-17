@@ -1,6 +1,9 @@
 
 # YeşilEkran-yFinance
 
+Veri çekme kaynağı: yfinance (https://github.com/ranaroussi/yfinance)
+Yahoo Finance verileri bu açık kaynak proje esas alınarak çekilmektedir.
+
 - Ücretsiz
 - Canlı grafikler  (hacim  verisi dahil)
 - Sınırsız indicator
