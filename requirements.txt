@@ -1,0 +1,3 @@
+# YeşilEkran-yFinance için çalışma zamanı bağımlılığı YOKTUR: veri köprüsü (data_bridge.py) yalnızca Python standart kütüphanesini kullanır.
+# Sadece .exe üretmek (build.bat) için gerekir:
+pyinstaller>=6.0
